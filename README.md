@@ -44,6 +44,8 @@ npx my-mem init
 ~/.AppData/MyMem/
 ├── config.json      # 用户配置
 ├── vectors.db       # SQLite 向量数据库
+├── skill.md       # 技能文档存储, 为其他 Agent 提供能力
+├── references/       # 参考文档存储, skill 的补充
 ├── ...       # 其他核心文件
 └── memories/        # 记忆文档存储
     └── 2026-02-01.md
@@ -87,8 +89,8 @@ npx my-mem init
 
 | 字段 | 说明 | 默认值 |
 |------|------|--------|
-| `provider` | 嵌入模型提供商 | `openai` |
-| `model` | 模型名称 | `text-embedding-3-small` |
+| `provider` | 嵌入模型提供商 | `ollama` |
+| `model` | 模型名称 | `bge-m3` |
 | `chunkSize` | 文档分块大小（token） | `400` |
 | `overlap` | 分块重叠大小（token） | `80` |
 | `vectorWeight` | 向量搜索权重 | `0.7` |
